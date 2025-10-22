@@ -5,6 +5,8 @@ from database.migrations import migrate
 from forms.dashboard import DashboardPage 
 
 
+import utils.transport
+import utils.session
 def main():
     migrate()
 

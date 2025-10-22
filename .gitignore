@@ -135,7 +135,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -214,3 +213,5 @@ data/
 *.log
 *.sql
 *.sqlite3
+config.bat
+node_modules
